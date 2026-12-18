@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Model weights
+*.pt
+*.safetensors
+*.bin
+*.ckpt
+
+# Outputs and fine-tuned models
+output/
+Fine-tuned_model/**/*.safetensors
+Fine-tuned_model/**/*.bin
+
+# Environment
+.venv/
+venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
